@@ -1,0 +1,55 @@
+li[data-index="rs-3"] .slotholder .tp-bgimg.defaultimg {
+    animation: zoomInOut 12s ease-in-out infinite;
+}
+
+li[data-index="rs-2"] .slotholder .tp-bgimg.defaultimg {
+    animation: zoomRotate 12s ease-in-out infinite;
+}
+
+li[data-index="rs-1"] .slotholder .tp-bgimg.defaultimg {
+    animation: zoomPan 15s ease-in-out infinite;
+    transform-origin: right center;
+}
+
+/* Keyframes for infinite zoom */
+@keyframes zoomInOut {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes zoomRotate {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(1.1) rotate(1deg);
+    }
+
+    50% {
+        transform: scale(1.2) rotate(-1deg);
+    }
+
+    75% {
+        transform: scale(1.1) rotate(1deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes zoomPan {
+    0% {
+        transform: scale(1) translate(0, 0);
+    }
+
+    100% {
+        transform: scale(1.15) translate(-10px, -10px);
+    }
+}

@@ -1,0 +1,45 @@
+.rev_slider_wrapper,
+.rev_slider_wrapper * {
+    direction: ltr;
+}
+
+#slide-1-layer-1,
+#slide-1-layer-2,
+#slide-1-layer-3,
+#slide-1-layer-4,
+#slide-3-layer-3,
+#slide-3-layer-2,
+#slide-3-layer-3,
+#slide-3-layer-4,
+#slide-2-layer-2,
+#slide-2-layer-2,
+#slide-2-layer-3,
+#slide-2-layer-4 {
+    direction: rtl !important;
+}
+
+#slide-3-layer-3,
+#slide-3-layer-2,
+#slide-3-layer-3,
+#slide-3-layer-4 {
+    text-align: right !important;
+}
+
+#rev_slider_home,
+#home {
+    max-height: 100vh !important;
+    height: 100vh !important;
+}
+
+@media (max-width:768px) {
+
+    #rev_slider_home,
+    #home {
+        max-height: 100vh !important;
+        height: 100vh !important;
+    }
+}
+
+.tp-mask-wrap {
+    text-align: end;
+}
