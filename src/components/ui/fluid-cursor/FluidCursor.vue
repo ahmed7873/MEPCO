@@ -845,14 +845,19 @@ onMounted(() => {
     return target;
   }
 
+  interface SupportedFormat {
+    internalFormat: number;
+    format: number;
+  }
+
   function initFramebuffers() {
     const simRes = getResolution(config.SIM_RESOLUTION!);
     const dyeRes = getResolution(config.DYE_RESOLUTION!);
 
     const texType = ext.halfFloatTexType;
-    const rgba = ext.formatRGBA;
-    const rg = ext.formatRG;
-    const r = ext.formatR;
+    const rgba = ext.formatRGBA as SupportedFormat;
+    const rg = ext.formatRG as SupportedFormat;
+    const r = ext.formatR as SupportedFormat;
     const filtering = ext.supportLinearFiltering ? gl.LINEAR : gl.NEAREST;
     gl.disable(gl.BLEND);
 
